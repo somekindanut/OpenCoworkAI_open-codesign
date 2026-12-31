@@ -14,7 +14,7 @@
     "test": "vitest run --passWithNoTests"
   },
   "dependencies": {
-    "@earendil-works/pi-ai": "^0.79.0",
+    "@earendil-works/pi-ai": "^0.99.2",
     "@open-codesign/shared": "workspace:*"
   },
   "devDependencies": {
